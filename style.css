@@ -1,0 +1,11 @@
+/* File CSS tambahan jika diperlukan */
+/* Saat ini kita menggunakan Tailwind CSS, jadi file ini bisa kosong */
+
+/* Contoh custom CSS jika diperlukan nanti */
+.custom-card {
+  transition: transform 0.2s;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+}
